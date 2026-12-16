@@ -1,12 +1,12 @@
 ### 2. Basic Electrical Engineering 
 
 **1. Unit 5: Electrical Wiring and Installations (30% Weightage) — Highest ROI**
-- [ ] LT Switchgear: SFU, MCB, ELCB, MCCB _(needs revision)_
-- [ ] Lamps, fixtures & reflectors; domestic, industrial & commercial illumination schemes; lumen requirements _(needs revision)_
-- [ ] Earthing: types and importance _(needs revision)_
-- [ ] Safety precautions for electrical appliances _(needs revision)_
-- [ ] Elementary calculations for appliance energy consumption and electricity bill _(unstudied — simple arithmetic)_
-- [ ] Types of batteries & characteristics (voltage, storage capacity, discharge curve, cycle life) _(unstudied — short theory)_
+- [x] LT Switchgear: SFU, MCB, ELCB, MCCB _(needs revision)_
+- [x] Lamps, fixtures & reflectors; domestic, industrial & commercial illumination schemes; lumen requirements _(needs revision)_
+- [x] Earthing: types and importance _(needs revision)_
+- [x] Safety precautions for electrical appliances _(needs revision)_
+- [x] Elementary calculations for appliance energy consumption and electricity bill _(unstudied — simple arithmetic)_
+- [x] Types of batteries & characteristics (voltage, storage capacity, discharge curve, cycle life) _(unstudied — short theory)_
 - [ ] Basic electrical measurements: Ammeter, Voltmeter, Wattmeter, Energy meter (working principle & connections) _(unstudied — standard diagrams)_
     
 
