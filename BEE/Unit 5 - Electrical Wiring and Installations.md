@@ -38,7 +38,7 @@ Protective devices automatically disconnect (cut) the electrical circuit during 
 2. **Cartridge Fuse:**
    * A totally enclosed fuse element inside an insulating cylindrical tube with metallic end caps.
 1. **High Rupturing Capacity (HRC) Fuse:**
-		![[Pasted image 20261217002428.png|337]]
+		![HRC fuse](hrc-fuse.png)
    * Consists of a heat-resisting, incombustible ceramic cylindrical body with brass end caps, copper contacts, a fuse element (usually silver or copper), and an inner filling of **quartz powder** (which acts as an arc-quenching medium).
    * Operates at very high speed by detecting and clearing heavy faults rapidly. Must be replaced after each operation.
 4. **Liquid Fuse:**
@@ -62,7 +62,7 @@ Protective devices automatically disconnect (cut) the electrical circuit during 
 ---
 
 ## 4. Miniature Circuit Breaker (MCB)
-![[Pasted image 20261217002457.png|291]]
+![MCB](mcb.png)
 ### Definition
 An MCB is an electromechanical switch that automatically opens the circuit during an overload or short circuit and can be manually reset once the fault is cleared.
 
@@ -90,7 +90,7 @@ An MCB is an electromechanical switch that automatically opens the circuit durin
 
 ## 6. Earth Leakage Circuit Breaker (ELCB)
 
-![[Pasted image 20261217002535.png|303]]
+![ELCB](elcb.png)
 
 ### Purpose and Types
 * Protects humans from electric shock (typically trips at a leakage current of $\approx 30\text{ mA}$) and prevents fires caused by earth leakage.
@@ -122,7 +122,7 @@ An MCB is an electromechanical switch that automatically opens the circuit durin
 ---
 
 ## 8. Moulded Case Circuit Breaker (MCCB)
-![[Pasted image 20261217002614.png|325]]
+![MCCB](mccb.png)
 
 ### Definition
 An MCCB is a heavy-duty electromechanical circuit breaker housed in a moulded insulating case, designed for overload and short-circuit protection in high-current circuits ranging from **$63\text{ A}$ to $3000\text{ A}$**, featuring adjustable trip settings.
@@ -159,7 +159,7 @@ Earthing connects the metallic body of an appliance to the ground through a wire
 ---
 
 ## 11. Pipe Earthing
-![[Pasted image 20261217002650.png|326]]
+![Pipe earthing](pipe-earthing.png)
 ### Construction
 * **Electrode:** A perforated Galvanized Iron (GI) pipe with a diameter of not less than **$38\text{ mm}$** and a length of **$2\text{ m}$** (increased to **$2.75\text{ m}$** in dry or rocky soil).
 * **Perforations:** Holes of **$12\text{ mm}$ diameter** are drilled along the lower portion of the pipe to allow water to seep into the surrounding soil.
@@ -175,7 +175,7 @@ Earthing connects the metallic body of an appliance to the ground through a wire
 ---
 
 ## 12. Plate Earthing
-![[Pasted image 20261217002716.png|311]]
+![Plate earthing](plate-earthing.png)
 ### Construction
 * **Electrode:** A **$60\text{ cm} \times 60\text{ cm}$** Galvanized Iron (GI) plate (minimum $6.3\text{ mm}$ thick) or Copper plate (minimum $3.15\text{ mm}$ thick).
 * **Pit:** A vertical pit of **$3\text{ m}$ to $4\text{ m}$** depth depending on soil conditions.
