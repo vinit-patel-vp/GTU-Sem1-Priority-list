@@ -1,9 +1,9 @@
 ### Basic Mechanical Engineering
 
 **1. Unit 1: Basic Terminology and Energy (14% Weightage) — Highest ROI**
-- [ ] Prime movers and their types _(quick revision)_
+- [x] Prime movers and their types _(quick revision)_
 - [ ] Force, Pressure, Energy, Work, Power, System, Heat, Temperature, Specific heat capacity, Process, Cycle, Internal energy, Enthalpy _(quick revision)_
-- [ ] Statements of Zeroth law and First law _(quick revision)_
+- [x] Statements of Zeroth law and First law _(quick revision)_
 - [ ] Energy sources: Fossil, Nuclear, Hydrogen, Hydro, Solar, Wind, Bio-fuels _(quick revision)_
 - [ ] Environmental issues: Global warming & Ozone depletion _(quick revision)_
     
@@ -28,7 +28,7 @@
 **4. Unit 4: Steam Boilers (10% Weightage) — High ROI**
 - [ ] Introduction and classification _(quick revision)_
 - [ ] Cochran, Lancashire, and Babcock & Wilcox boilers _(detailed revision — practice diagrams)_
-- [ ] Functioning of different boiler mountings and accessories _(detailed revision)_
+- [x] Functioning of different boiler mountings and accessories _(detailed revision)_
     
 
 **5. Unit 8: Engineering Materials (6% Weightage) — Medium-High ROI**
