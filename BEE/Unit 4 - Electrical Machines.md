@@ -20,7 +20,7 @@ The two basic parts of a motor are:
 
 Consider three identical windings ($R$, $Y$, $B$) which are placed on the stator $120^\circ$ apart from each other. A three-phase AC supply is given to these phase windings.
 
-*![[RMF.png|249]]
+![RMF](RMF.png)
 
 *   Each winding sets up a pulsating flux along its own axis, and the three fluxes add up as phasors at every instant.
 *   The resultant flux maintains a constant magnitude of **$1.5\phi_m$** and rotates around the stator at synchronous speed ($N_s$).
@@ -45,7 +45,7 @@ $$\phi_B = \phi_m \sin(0^\circ - 240^\circ) = -\phi_m \sin(240^\circ) = +\frac{\
 
 **Finding the total resultant flux ($\phi_r$):**  
 Since $\phi_R = 0$, the resultant is the vector sum of $\phi_B$ and $-\phi_Y$. Using the parallelogram law (with $D$ as the midpoint and the angle with the resultant being $30^\circ$):
-![[RMF_at_0.png]]
+![RMF_at_0](RMF_at_0.png)
 
 $$\phi_r = 2 \times OD$$
 $$\phi_r = 2 \times (OB \cos 30^\circ)$$
@@ -66,7 +66,7 @@ $$\phi_r = 1.5\phi_m$$
 
 ### How to make it self-starting?
 We need to create a rotating magnetic field by some means for a single-phase induction motor to be self-starting. 
-![[single_phase_IM.png]]
+![Single_phase_IM](Single_phase_IM.png)
 
 We can do this by **converting the single-phase supply into a two-phase supply** by adding an additional **starting (auxiliary) winding** placed $90^\circ$ apart from the main (working) winding. 
 *   Together with the main winding, the starting winding creates currents that are out of phase, producing a rotating magnetic field and starting torque.
@@ -108,7 +108,7 @@ A BLDC (Brushless DC) motor runs from a DC supply and has the same working princ
 The working principle remains the same, but the construction design differs:
 1.  **Inner Rotor Motor:** Most common; provides high torque.
 2.  **Outer Rotor Motor:** Provides low cogging torque.
-![[BLDC_types.png]]
+![BLDC_types](BLDC_types.png)
 
 ### Construction
 *   **Stator:** Contains three-phase windings to create a magnetic field.
