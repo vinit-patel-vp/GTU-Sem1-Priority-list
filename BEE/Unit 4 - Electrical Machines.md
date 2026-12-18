@@ -66,7 +66,7 @@ $$\phi_r = 1.5\phi_m$$
 
 ### How to make it self-starting?
 We need to create a rotating magnetic field by some means for a single-phase induction motor to be self-starting. 
-![Single_phase_IM](Single_phase_IM.png)
+![single_phase_IM](single_phase_IM.png)
 
 We can do this by **converting the single-phase supply into a two-phase supply** by adding an additional **starting (auxiliary) winding** placed $90^\circ$ apart from the main (working) winding. 
 *   Together with the main winding, the starting winding creates currents that are out of phase, producing a rotating magnetic field and starting torque.
