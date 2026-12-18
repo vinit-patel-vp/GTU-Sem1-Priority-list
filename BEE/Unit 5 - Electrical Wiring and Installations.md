@@ -354,3 +354,90 @@ $$\text{Monthly Energy} = 4.49325\text{ kWh/day} \times 30\text{ days} = 134.797
 
 **4. Total Electricity Bill:**
 $$\text{Total Bill} = 134.7975\text{ Units} \times ₹3.50/\text{Unit} = ₹471.79$$
+
+
+# 1. Ammeter (3 Marks)
+
+- **Function:** Measures electric current in a circuit.
+- **Connection:** Always connected in series with the load or circuit.
+- **Resistance:** Has very low resistance so that it does not alter the circuit current.
+
+# 2. Voltmeter (3 Marks — Winter 2025)
+
+- **Function:** Measures the potential difference (voltage) between two points.
+- **Connection:** Connected in parallel across the part of the circuit being measured.
+- **Resistance:** Has very high resistance so that it draws very little current from the circuit.
+
+### Working Principle (Moving-Coil Voltmeter)
+
+1. A coil carrying a small current is placed inside the magnetic field of a permanent magnet.
+2. The current produces a torque that turns the pointer against a spring.
+3. A high resistance (multiplier) is connected in series with the coil.
+4. The current and pointer deflection are directly proportional to the applied voltage.
+
+\[
+I = \frac{V}{R_{\text{total}}}
+\]
+
+# 3. Wattmeter (4 Marks — Winter 2025)
+
+- **Function:** Measures active (true) power in a circuit in watts (W).
+
+\[
+P = VI\cos\phi
+\]
+
+### Construction (Two Coils)
+
+1. **Current Coil (Fixed):** Has low resistance and is connected in series with the load.
+2. **Pressure Coil (Moving):** Has high resistance and is connected in parallel across the load.
+
+### Working
+
+The interaction of the magnetic fields produced by the two coils produces a deflection proportional to the active power.
+
+\[
+P = VI\cos\phi
+\]
+
+### Comparison: Wattmeter vs. Ammeter vs. Voltmeter
+
+| Instrument | Measures | Connection | Resistance |
+|---|---|---|---|
+| Wattmeter | Power | Current coil in series and pressure coil in parallel | Both coils |
+| Ammeter | Current | In series | Very low |
+| Voltmeter | Voltage | In parallel | Very high |
+
+# 4. Energy Meter (7 Marks — Winter 2024)
+
+**Function:** Measures the total electrical energy consumed in kilowatt-hours (kWh).
+
+A single-phase induction-type energy meter works on the principle of a small induction motor.
+
+### Main Parts
+
+1. **Series Coil:** Carries the load current.
+2. **Shunt (Pressure) Coil:** Connected across the supply and is highly inductive.
+3. **Aluminium Disc:** Mounted on a spindle between the coils.
+4. **Brake Magnet:** A permanent magnet that controls the speed of the disc.
+5. **Registering Mechanism:** Records the energy consumed in units.
+
+### Working Principle
+
+1. The series and shunt coils produce two alternating magnetic fluxes displaced in phase and space.
+2. These fluxes induce eddy currents in the aluminium disc.
+3. The interaction between the magnetic fluxes and eddy currents produces driving torque, which rotates the disc.
+4. The driving torque is proportional to the active power.
+
+\[
+T_d \propto VI\cos\phi
+\]
+
+5. The permanent brake magnet produces braking torque due to eddy currents in the rotating disc.
+6. At steady speed, driving torque equals braking torque.
+
+\[
+N \propto VI\cos\phi
+\]
+
+7. The total number of revolutions of the disc is proportional to the electrical energy consumed. The registering mechanism records this energy in kWh.
