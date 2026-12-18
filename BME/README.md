@@ -25,9 +25,9 @@
 - [ ] Use of steam tables and steam calorimeters _(unstudied)_
     
 
-**4. Unit 4: Steam Boilers (10% Weightage) — High ROI**
-- [ ] Introduction and classification _(quick revision)_
-- [ ] Cochran, Lancashire, and Babcock & Wilcox boilers _(detailed revision — practice diagrams)_
+**4. Unit 4: Steam Boilers (10% Weightage) — High ROI - *Completed***
+- [x] Introduction and classification _(quick revision)_
+- [x] Cochran, Lancashire, and Babcock & Wilcox boilers _(detailed revision — practice diagrams)_
 - [x] Functioning of different boiler mountings and accessories _(detailed revision)_
     
 
@@ -41,7 +41,7 @@
 - [ ] Domestic refrigerator; Window and split air conditioners _(unstudied)_
     
 
-**7. Unit 5: Air Compressors and Pumps (10% Weightage) — Medium-Low ROI
+**7. Unit 5: Air Compressors and Pumps (10% Weightage) — Medium-Low ROI**
 - [ ] Types & operation of Reciprocating and Rotary air compressors; significance of multistage compression _(quick revision)_
 - [ ] Types & operation of Reciprocating, Rotary, and Centrifugal pumps; Priming _(unstudied)_
     
